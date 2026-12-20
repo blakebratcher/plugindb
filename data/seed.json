@@ -238,6 +238,11 @@
       "website": "https://blackroosteraudio.com"
     },
     {
+      "slug": "blok-audio",
+      "name": "BLOK Audio",
+      "website": "https://blokaudio.com"
+    },
+    {
       "slug": "blue-cat-audio",
       "name": "Blue Cat Audio",
       "website": "https://www.bluecataudio.com"
@@ -66669,6 +66674,133 @@
         "sample-based"
       ],
       "image_url": ""
+    },
+    {
+      "slug": "blok-cinematic-piano",
+      "name": "CINEMATIC PIANO",
+      "manufacturer_slug": "blok-audio",
+      "category": "instrument",
+      "subcategory": "piano",
+      "formats": [
+        "VST3",
+        "AU"
+      ],
+      "aliases": [
+        "CINEMATIC PIANO",
+        "BLOK CINEMATIC PIANO",
+        "BLOK Audio CINEMATIC PIANO"
+      ],
+      "daws": [],
+      "os": [
+        "windows",
+        "macos"
+      ],
+      "description": "Piano instrument that blends felt and natural resonance. Growth adds an evolving pad and Memory generates harmonic echoes.",
+      "price_type": "subscription",
+      "url": "https://blokaudio.com/plugins#plugin-cinematic-piano",
+      "year": 2026,
+      "tags": [
+        "piano",
+        "felt",
+        "ambient",
+        "cinematic",
+        "pads"
+      ]
+    },
+    {
+      "slug": "blok-pluq",
+      "name": "PLUQ",
+      "manufacturer_slug": "blok-audio",
+      "category": "instrument",
+      "subcategory": "synth",
+      "formats": [
+        "VST3",
+        "AU"
+      ],
+      "aliases": [
+        "PLUQ",
+        "BLOK PLUQ",
+        "BLOK Audio PLUQ"
+      ],
+      "daws": [],
+      "os": [
+        "windows",
+        "macos"
+      ],
+      "description": "Plucked synthesizer with adjustable attack, decay, tone and velocity response, plus delay and reverb.",
+      "price_type": "subscription",
+      "url": "https://blokaudio.com/plugins#plugin-pluq",
+      "year": 2026,
+      "tags": [
+        "synthesizer",
+        "plucked",
+        "delay",
+        "reverb"
+      ]
+    },
+    {
+      "slug": "blok-subr",
+      "name": "SUBR",
+      "manufacturer_slug": "blok-audio",
+      "category": "instrument",
+      "subcategory": "bass-synth",
+      "formats": [
+        "VST3",
+        "AU"
+      ],
+      "aliases": [
+        "SUBR",
+        "BLOK SUBR",
+        "BLOK Audio SUBR"
+      ],
+      "daws": [],
+      "os": [
+        "windows",
+        "macos"
+      ],
+      "description": "Monophonic sine bass synthesizer with glide, saturation, 808-style envelopes and an external sidechain input for ducking.",
+      "price_type": "subscription",
+      "url": "https://blokaudio.com/plugins#plugin-subr",
+      "year": 2026,
+      "tags": [
+        "synthesizer",
+        "bass",
+        "sub-bass",
+        "monophonic",
+        "808",
+        "sidechain"
+      ]
+    },
+    {
+      "slug": "blok-tines",
+      "name": "TINES",
+      "manufacturer_slug": "blok-audio",
+      "category": "instrument",
+      "subcategory": "piano",
+      "formats": [
+        "VST3",
+        "AU"
+      ],
+      "aliases": [
+        "TINES",
+        "BLOK TINES",
+        "BLOK Audio TINES"
+      ],
+      "daws": [],
+      "os": [
+        "windows",
+        "macos"
+      ],
+      "description": "MK1 electric piano with adjustable touch and tone, amp coloration, tremolo and reverb.",
+      "price_type": "subscription",
+      "url": "https://blokaudio.com/plugins#plugin-tines",
+      "year": 2026,
+      "tags": [
+        "electric-piano",
+        "keyboard",
+        "tremolo",
+        "reverb"
+      ]
     }
   ]
 }
