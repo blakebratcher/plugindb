@@ -926,7 +926,7 @@ input[type=number] { -moz-appearance: textfield !important; }
   .hero-title-row { gap: 8px; }
   .hero-stats-inline { gap: 8px; }
   .hero .search-wrap:focus-within .search-input-wrap { flex-basis: 100%; }
-  .category-filter-bar { flex-direction: column; align-items: stretch; }
+  .category-filter-bar { flex-flow: column nowrap; align-items: stretch; }
   .category-filter-bar .cat-pills-group { overflow-x: auto; flex-wrap: nowrap; padding-bottom: 4px; -webkit-overflow-scrolling: touch; }
   .category-filter-bar .filter-dropdowns-group { flex-wrap: wrap; }
   .plugin-grid, .mfr-grid { grid-template-columns: 1fr; }
